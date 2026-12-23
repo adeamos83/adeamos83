@@ -1,16 +1,21 @@
-## Hi there 👋
+### Ade Amos | Staff Frontend Engineer
 
-<!--
-**adeamos83/adeamos83** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Based in Houston, TX. I architect and scale production web applications with a focus on design systems, accessibility, internationalization, and frontend performance.
 
-Here are some ideas to get you started:
+**Core Focus**
+- **Frontend Architecture:** React, TypeScript, Next.js, modular component libraries, state management, and web performance
+- **Systems & Quality:** Design systems, WCAG accessibility, i18n/localization, automated testing, and CI/CD
+- **Full-Stack & Workflows:** Node.js, PostgreSQL, GraphQL/REST APIs, and internal developer tooling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Connect**
+- [LinkedIn](https://www.linkedin.com/in/adeamos)
+- [ade@adeamos.com](mailto:ade@adeamos.com)
+
+
+
+
+
+
+
+
+
